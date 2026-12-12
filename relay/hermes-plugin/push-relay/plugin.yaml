@@ -1,0 +1,7 @@
+name: push-relay
+version: "1.0"
+description: Tell the Hermes push relay when a chat from the iOS or Android app gets an answer, needs approval or fails, so the phone gets a notification.
+provides_hooks:
+  - post_llm_call
+  - on_human_input_request
+  - on_session_end

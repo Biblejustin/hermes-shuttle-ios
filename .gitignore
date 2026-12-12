@@ -1,0 +1,7 @@
+build/
+xcuserdata/
+*.xcuserstate
+.DS_Store
+__pycache__/
+build-device/
+build-testflight/
